@@ -1,0 +1,222 @@
+[
+  {
+    "dataset": "bdd100k",
+    "variant": "baseline",
+    "model_size_MiB": 162.8,
+    "onnx_nodes": 620,
+    "pilot_images": 8,
+    "parity_passed": true,
+    "checksum_valid": true,
+    "agreement_counts": {
+      "dominant_route": 8,
+      "native_label_vector": 8
+    },
+    "maximum_absolute_errors": {
+      "router_logits": 2.5033950805664062e-06,
+      "native_routing_probabilities": 5.364418029785156e-07,
+      "native_logits": 9.357929229736328e-06,
+      "native_probabilities": 1.9669532775878906e-06
+    }
+  },
+  {
+    "dataset": "bdd100k",
+    "variant": "advtrain",
+    "model_size_MiB": 162.8,
+    "onnx_nodes": 620,
+    "pilot_images": 8,
+    "parity_passed": true,
+    "checksum_valid": true,
+    "agreement_counts": {
+      "dominant_route": 8,
+      "native_label_vector": 8
+    },
+    "maximum_absolute_errors": {
+      "router_logits": 1.0132789611816406e-06,
+      "native_routing_probabilities": 2.384185791015625e-07,
+      "native_logits": 3.337860107421875e-06,
+      "native_probabilities": 6.556510925292969e-07
+    }
+  },
+  {
+    "dataset": "bdd100k",
+    "variant": "sentinel",
+    "model_size_MiB": 168.47,
+    "onnx_nodes": 1958,
+    "pilot_images": 8,
+    "parity_passed": true,
+    "checksum_valid": true,
+    "agreement_counts": {
+      "dominant_route": 8,
+      "native_label_vector": 8,
+      "policy_action": 8,
+      "automatic_release": 8,
+      "selected_label_vector": 8,
+      "cautious_label_vector": 8
+    },
+    "maximum_absolute_errors": {
+      "router_logits": 2.5033950805664062e-06,
+      "native_routing_probabilities": 5.364418029785156e-07,
+      "native_logits": 9.357929229736328e-06,
+      "native_probabilities": 1.9669532775878906e-06,
+      "cautious_routing_probabilities": 1.7881393432617188e-07,
+      "cautious_logits": 9.834766387939453e-06,
+      "cautious_probabilities": 1.9669532775878906e-06,
+      "detector_logits": 1.9073486328125e-05,
+      "risk_logits": 6.9141387939453125e-06,
+      "detector_probability": 0.0,
+      "native_risk": 1.1920928955078125e-06,
+      "cautious_risk": 1.2516975402832031e-06,
+      "selected_risk": 1.1920928955078125e-06,
+      "selected_logits": 9.357929229736328e-06,
+      "selected_probabilities": 1.9669532775878906e-06,
+      "policy_action": 0.0,
+      "automatic_release": 0.0
+    }
+  },
+  {
+    "dataset": "bdd100k",
+    "variant": "full",
+    "model_size_MiB": 168.47,
+    "onnx_nodes": 1958,
+    "pilot_images": 8,
+    "parity_passed": true,
+    "checksum_valid": true,
+    "agreement_counts": {
+      "dominant_route": 8,
+      "native_label_vector": 8,
+      "policy_action": 8,
+      "automatic_release": 8,
+      "selected_label_vector": 8,
+      "cautious_label_vector": 8
+    },
+    "maximum_absolute_errors": {
+      "router_logits": 1.0132789611816406e-06,
+      "native_routing_probabilities": 2.384185791015625e-07,
+      "native_logits": 3.337860107421875e-06,
+      "native_probabilities": 6.556510925292969e-07,
+      "cautious_routing_probabilities": 1.1920928955078125e-07,
+      "cautious_logits": 3.814697265625e-06,
+      "cautious_probabilities": 7.152557373046875e-07,
+      "detector_logits": 3.62396240234375e-05,
+      "risk_logits": 4.5299530029296875e-06,
+      "detector_probability": 3.986060619354248e-07,
+      "native_risk": 6.556510925292969e-07,
+      "cautious_risk": 6.258487701416016e-07,
+      "selected_risk": 6.556510925292969e-07,
+      "selected_logits": 3.337860107421875e-06,
+      "selected_probabilities": 6.556510925292969e-07,
+      "policy_action": 0.0,
+      "automatic_release": 0.0
+    }
+  },
+  {
+    "dataset": "nuimages",
+    "variant": "baseline",
+    "model_size_MiB": 162.8,
+    "onnx_nodes": 620,
+    "pilot_images": 8,
+    "parity_passed": true,
+    "checksum_valid": true,
+    "agreement_counts": {
+      "dominant_route": 8,
+      "native_label_vector": 8
+    },
+    "maximum_absolute_errors": {
+      "router_logits": 1.430511474609375e-06,
+      "native_routing_probabilities": 3.5762786865234375e-07,
+      "native_logits": 1.1205673217773438e-05,
+      "native_probabilities": 1.817941665649414e-06
+    }
+  },
+  {
+    "dataset": "nuimages",
+    "variant": "advtrain",
+    "model_size_MiB": 162.8,
+    "onnx_nodes": 620,
+    "pilot_images": 8,
+    "parity_passed": true,
+    "checksum_valid": true,
+    "agreement_counts": {
+      "dominant_route": 8,
+      "native_label_vector": 8
+    },
+    "maximum_absolute_errors": {
+      "router_logits": 1.1920928955078125e-06,
+      "native_routing_probabilities": 2.384185791015625e-07,
+      "native_logits": 2.1457672119140625e-06,
+      "native_probabilities": 4.172325134277344e-07
+    }
+  },
+  {
+    "dataset": "nuimages",
+    "variant": "sentinel",
+    "model_size_MiB": 168.47,
+    "onnx_nodes": 1958,
+    "pilot_images": 8,
+    "parity_passed": true,
+    "checksum_valid": true,
+    "agreement_counts": {
+      "dominant_route": 8,
+      "native_label_vector": 8,
+      "policy_action": 8,
+      "automatic_release": 8,
+      "selected_label_vector": 8,
+      "cautious_label_vector": 8
+    },
+    "maximum_absolute_errors": {
+      "router_logits": 1.430511474609375e-06,
+      "native_routing_probabilities": 3.5762786865234375e-07,
+      "native_logits": 1.1205673217773438e-05,
+      "native_probabilities": 1.817941665649414e-06,
+      "cautious_routing_probabilities": 1.7881393432617188e-07,
+      "cautious_logits": 1.3828277587890625e-05,
+      "cautious_probabilities": 1.7136335372924805e-06,
+      "detector_logits": 1.33514404296875e-05,
+      "risk_logits": 1.7285346984863281e-06,
+      "detector_probability": 2.7775058697443455e-08,
+      "native_risk": 3.5762786865234375e-07,
+      "cautious_risk": 2.086162567138672e-07,
+      "selected_risk": 3.5762786865234375e-07,
+      "selected_logits": 1.1205673217773438e-05,
+      "selected_probabilities": 1.817941665649414e-06,
+      "policy_action": 0.0,
+      "automatic_release": 0.0
+    }
+  },
+  {
+    "dataset": "nuimages",
+    "variant": "full",
+    "model_size_MiB": 168.47,
+    "onnx_nodes": 1958,
+    "pilot_images": 8,
+    "parity_passed": true,
+    "checksum_valid": true,
+    "agreement_counts": {
+      "dominant_route": 8,
+      "native_label_vector": 8,
+      "policy_action": 8,
+      "automatic_release": 8,
+      "selected_label_vector": 8,
+      "cautious_label_vector": 8
+    },
+    "maximum_absolute_errors": {
+      "router_logits": 1.1920928955078125e-06,
+      "native_routing_probabilities": 2.384185791015625e-07,
+      "native_logits": 2.1457672119140625e-06,
+      "native_probabilities": 4.172325134277344e-07,
+      "cautious_routing_probabilities": 5.960464477539063e-08,
+      "cautious_logits": 1.9073486328125e-06,
+      "cautious_probabilities": 3.2782554626464844e-07,
+      "detector_logits": 2.5510787963867188e-05,
+      "risk_logits": 8.285045623779297e-06,
+      "detector_probability": 2.652406692504883e-06,
+      "native_risk": 9.5367431640625e-07,
+      "cautious_risk": 1.0728836059570312e-06,
+      "selected_risk": 9.5367431640625e-07,
+      "selected_logits": 2.1457672119140625e-06,
+      "selected_probabilities": 4.172325134277344e-07,
+      "policy_action": 0.0,
+      "automatic_release": 0.0
+    }
+  }
+]
